@@ -178,7 +178,6 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <div style="background:#00aaff;color:#000;font-weight:700;padding:6px 14px;display:flex;justify-content:space-between;margin:38px 0 18px"><span>últimos writeups e projetos</span><a href="https://github.com/carvsec" style="color:#000;text-decoration:none">ver todos no github →</a></div>
 <div class="grid">
 <div class="card">
-<img src="assets/projeto-sherlocks.png" alt="Lista de Sherlocks concluídos no Hack The Box">
 <h3><a href="https://github.com/carvsec/htb-sherlocks">Sherlocks do Hack The Box</a></h3>
 <p>Dezoito labs de investigação concluídos e documentados um a um: cenário, o que eu investiguei, achados e conclusão. Cobre DFIR, análise de malware e threat intelligence. Os três que melhor mostram trabalho de SOC N1 são Reaper, correlação de PCAP com logs a partir de alerta de SIEM, Campfire-1, Kerberoasting com logs do controlador de domínio, e Unit42, malware com logs Sysmon e exfiltração.</p>
 <p><b>Competências:</b> Wireshark, forense Windows, MFTECmd, ShellBags Explorer, Timeline Explorer, CyberChef, MITRE ATT&amp;CK</p>
@@ -267,6 +266,21 @@ document.querySelectorAll('nav.tabs button').forEach(function(b){
     document.getElementById(b.dataset.tab).classList.add('active');
   });
 });
+</script>
+<div id="lightbox" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.92);z-index:60;align-items:center;justify-content:center;cursor:zoom-out">
+<img id="lightbox-img" style="max-width:94vw;max-height:94vh;border:1px solid #00aaff">
+</div>
+<script>
+(function(){
+  var box=document.getElementById('lightbox'),img=document.getElementById('lightbox-img');
+  document.querySelectorAll('img').forEach(function(i){
+    if(i.id==='lightbox-img')return;
+    i.style.cursor='zoom-in';
+    i.addEventListener('click',function(e){e.preventDefault();img.src=i.src;box.style.display='flex';});
+  });
+  box.addEventListener('click',function(){box.style.display='none';});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')box.style.display='none';});
+})();
 </script>
 </body>
 </html>
