@@ -6,80 +6,126 @@
 <title>Pedro Carvalho | SOC e Blue Team</title>
 <meta name="description" content="Portfólio de Pedro Carvalho, estudante de Segurança da Informação com foco em SOC e Blue Team.">
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
-:root{--bg:#0a0f1a;--panel:#0f1729;--card:#121d33;--line:#223354;--text:#eef3fb;--muted:#a7b6cf;--accent:#38bdf8;--green:#9fef00;--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(900px 500px at 85% -10%,rgba(56,189,248,.18),transparent 60%),radial-gradient(700px 420px at -10% 20%,rgba(159,239,0,.10),transparent 55%),var(--bg);color:var(--text);line-height:1.7}
-.wrap{max-width:1040px;margin:0 auto;padding:56px 22px 80px}
-.tag{color:var(--green);font-family:'JetBrains Mono',monospace;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
-h1{font-size:clamp(42px,7vw,68px);line-height:1.02;margin:12px 0;letter-spacing:-.02em}
-h1 .grad{background:linear-gradient(90deg,var(--accent),var(--green));-webkit-background-clip:text;background-clip:text;color:transparent}
-h2{font-size:30px;margin:40px 0 16px;letter-spacing:-.01em}h3{margin:0 0 8px;font-size:19px}
-p,ul,li{color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.term{background:rgba(10,16,30,.85);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;font-family:'JetBrains Mono',monospace;font-size:15px;margin:26px 0;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.term:before{content:"● ● ●";display:block;color:#3b4d75;letter-spacing:6px;margin-bottom:12px;font-size:12px}
-.term .cmd{color:var(--green)}.term .out{color:var(--text)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin:26px 0}
-.stat{background:linear-gradient(180deg,var(--card),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center;transition:transform .2s,border-color .2s}
-.stat:hover{transform:translateY(-3px);border-color:var(--accent)}
-.stat b{display:block;font-size:34px;color:var(--accent)}.stat span{color:var(--muted);font-size:14px}
-nav.tabs{position:sticky;top:14px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 10px;background:rgba(13,20,38,.88);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:999px;padding:8px}
-nav.tabs button{flex:1;background:transparent;border:0;color:var(--muted);border-radius:999px;padding:10px 14px;font:600 15px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
+:root{--bg:#050505;--panel:#0a0a0a;--line:#262626;--text:#e8e8e8;--muted:#9a9a9a;--red:#ff3b30;--green:#9fef00}
+*{box-sizing:border-box}
+body{margin:0;font-family:'JetBrains Mono',ui-monospace,monospace;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px 70px;border-left:1px solid var(--line);border-right:1px solid var(--line);min-height:100vh}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
+.logo{font-weight:700;color:var(--text)}.logo span{color:var(--red)}
+nav.tabs{display:flex;gap:20px;flex-wrap:wrap}
+nav.tabs button{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:0}
 nav.tabs button:hover{color:var(--text)}
-nav.tabs button.active{background:linear-gradient(90deg,var(--accent),#22d3ee);color:#04222e}
-section.tab{display:none;animation:fade .35s ease}section.tab.active{display:block}
-@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
-.card{background:linear-gradient(180deg,var(--card),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:20px;transition:transform .2s,border-color .2s,box-shadow .2s}
-.card:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 20px 44px rgba(0,0,0,.4)}
-.card img{width:100%;border-radius:12px;border:1px solid var(--line);margin-bottom:14px}
-.pills{display:flex;flex-wrap:wrap;gap:9px}.pill{border:1px solid var(--line);background:rgba(56,189,248,.07);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--text)}
-.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.btn{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 20px;font-weight:700;color:var(--text);transition:.2s}
-.btn:hover{border-color:var(--green);color:var(--green);text-decoration:none;transform:translateY(-2px)}
-.status{display:inline-block;color:#06281c;background:linear-gradient(90deg,#34d399,var(--green));font-weight:800;border-radius:999px;padding:8px 18px}
-.timeline{border-left:2px solid var(--line);padding-left:24px;margin-top:10px}.timeline div{margin-bottom:24px;position:relative}
-.timeline div:before{content:"";width:12px;height:12px;background:var(--green);border:3px solid var(--bg);border-radius:50%;position:absolute;left:-31px;top:7px}
-.when{color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em}
-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-td{padding:12px 16px;border-bottom:1px solid var(--line);color:var(--muted)}tr:last-child td{border-bottom:0}
-td:first-child{color:var(--text);font-weight:700;white-space:nowrap}
-footer{margin-top:64px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px;text-align:center}
+nav.tabs button.active{color:var(--text)}
+nav.tabs button.active:before{content:"[ ";color:var(--red)}
+nav.tabs button.active:after{content:" ]";color:var(--red)}
+.ascii{color:#c46a5e;font-size:8.5px;line-height:1.05;text-align:center;white-space:pre;overflow:hidden;margin:34px 0 10px;user-select:none}
+.tag{color:var(--muted);font-size:13px}
+h1{font-size:34px;margin:8px 0;letter-spacing:-.01em}
+h2{font-size:20px;margin:38px 0 14px;color:var(--text)}
+h2:before{content:"$ ";color:var(--red)}
+h3{margin:0 0 8px;font-size:16px}
+p,ul,li{color:var(--muted)}a{color:var(--text);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
+a:hover{color:var(--red)}
+.term{margin:22px 0}.term .cmd{color:var(--text)}.term .cmd:before{content:"$ ";color:var(--red);font-weight:700}
+.term .out{color:var(--muted);padding-left:18px}
+.status{color:var(--green)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);margin:26px 0}
+.stat{padding:16px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
+.stat b{display:block;font-size:26px;color:var(--text)}.stat span{color:var(--muted);font-size:12px}
+section.tab{display:none}section.tab.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{border:1px solid var(--line);padding:16px;background:var(--panel)}
+.card:hover{border-color:var(--red)}
+.card img{width:100%;border:1px solid var(--line);margin-bottom:12px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{border:1px solid var(--line);padding:3px 10px;font-size:13px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-size:14px}
+.timeline{border-left:1px solid var(--line);padding-left:22px}.timeline div{margin-bottom:22px;position:relative}
+.timeline div:before{content:"";width:7px;height:7px;background:var(--red);position:absolute;left:-26px;top:9px}
+.when{color:var(--red);font-size:12px}
+table{width:100%;border-collapse:collapse}td{padding:9px 10px;border-bottom:1px solid var(--line);color:var(--muted);font-size:14px}
+td:first-child{color:var(--text);white-space:nowrap}
+footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){.ascii{font-size:5.5px}nav.tabs{gap:12px}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-<div class="tag">SOC · Blue Team · Cloud Security</div>
-<h1>Pedro <span class="grad">Carvalho</span></h1>
-<div class="term">
-<div><span class="cmd">$ whoami</span></div>
-<div class="out">pedro carvalho — analista SOC em formação · blue team · santos, são paulo</div>
-<div><span class="cmd">$ cat README.md</span></div>
-<div class="out">Estudante de Segurança da Informação. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</div>
+<div class="topbar">
+<div class="logo"><span>&gt;</span> carvsec</div>
+<nav class="tabs">
+<button data-tab="apresentacao" class="active">início</button>
+<button data-tab="projetos">projetos</button>
+<button data-tab="certificacoes">certificações</button>
+<button data-tab="trajetoria">trajetória</button>
+<button data-tab="agora">agora</button>
+</nav>
 </div>
-<p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital, com disponibilidade para escala noturna e 12x36.</p>
+<pre class="ascii">                                                   ::
+                                 .:==-::.:-----::.  .:.
+                                :=******+++++==-:..  .-:
+                               :+*******+++++++=:..:..--.
+                             ..=+**************+-:.:=:--:
+                              .=++=====+*##**+-:::..=+-::
+                              .+=+**+==+*##+-:-===-:=#=::
+                              :+++=-::-+***=. :=:...-%=:-
+                              -**++++=++***+.  :--:..=+.-
+                           ==.=*******##****-  .-=--:-*:--.
+                          .**=+**########***-   :==-:-#*:::
+                          .*#++*########*+*+...:+*+-:=%*.::
+                          .***+*##########**+--=**+=:+%+ ::
+                           =##+**##%###*+++=----+++=:*%-.-
+                            :=+**##%##****++=-:-++=-=#%:.
+                              .+*#########****+==+--*%=
+                               -+*########***+=-:--*%%-
+                               :++***######**+--++*%%%-
+                               :**+==++++++=-:-+**#**%-
+                               :##**+===--:...----::=#=
+                               :####**+++==-:...  ...++.
+                               :#####+****++=---==--....
+                                -*##%%%####**++++=-.
+                                  .:-=+++++=-::..
+                                                                            .
+                                                                              ..
+                                                                                ..
+                                                                                 ..
+                                                                                  .:
+
+
+
+
+
+
+
+
+
+
+
+
+</pre>
+<div class="term">
+<div class="cmd">whoami</div>
+<div class="out">pedro carvalho — analista SOC em formação · blue team · santos, são paulo</div>
+<div class="cmd">cat README.md</div>
+<div class="out">Estudante de Segurança da Informação. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</div>
+<div class="cmd">ls projetos/ certificações/ sobre.md</div>
+</div>
+<p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital, escala noturna e 12x36.</p>
 <div class="stats">
-<div class="stat"><b>18</b><span>Sherlocks concluídos</span></div>
-<div class="stat"><b>46</b><span>nível no Hack The Box</span></div>
+<div class="stat"><b>18</b><span>sherlocks concluídos</span></div>
+<div class="stat"><b>46</b><span>nível no hack the box</span></div>
 <div class="stat"><b>11</b><span>semanas de sequência</span></div>
 <div class="stat"><b>4</b><span>certificações e badges</span></div>
 </div>
 <div class="links">
-<a class="btn" href="https://www.linkedin.com/in/pedroalvesc/">LinkedIn</a>
-<a class="btn" href="https://github.com/carvsec">GitHub</a>
-<a class="btn" href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">Hack The Box</a>
-<a class="btn" href="mailto:pedroalvesscarvalho@gmail.com">E-mail</a>
+<a href="https://www.linkedin.com/in/pedroalvesc/">linkedin</a>
+<a href="https://github.com/carvsec">github</a>
+<a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">hack the box</a>
+<a href="mailto:pedroalvesscarvalho@gmail.com">e-mail</a>
 </div>
 </header>
 
-<nav class="tabs">
-<button data-tab="apresentacao" class="active">Apresentação</button>
-<button data-tab="projetos">Projetos</button>
-<button data-tab="certificacoes">Certificações</button>
-<button data-tab="trajetoria">Trajetória</button>
-<button data-tab="agora">No que estou trabalhando</button>
-</nav>
 
 <section id="apresentacao" class="tab active">
 <h2>Sobre mim</h2>
