@@ -27,8 +27,8 @@ h2:before{content:"$ ";color:var(--red)}
 h3{margin:0 0 8px;font-size:16px}
 p,ul,li{color:var(--muted)}a{color:var(--text);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
 a:hover{color:var(--red)}
-.term{margin:22px 0}.term .cmd{color:var(--text)}.term .cmd:before{content:"$ ";color:var(--red);font-weight:700}
-.term .out{color:var(--muted);padding-left:18px}
+.term{margin:26px 0;border:1px solid var(--line);background:#070b12;padding:22px 24px}.term .cmd{color:#fff;font-weight:700;font-size:17px;margin-top:14px}.term .cmd:first-child{margin-top:0}.term .cmd:before{content:"$ ";color:var(--red);font-weight:700}
+.term .out{color:var(--muted);padding-left:20px;font-size:15px}
 .status{color:var(--green)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border:1px solid var(--line);margin:26px 0}
 .stat{padding:16px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border-right:0}
@@ -107,7 +107,7 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <section id="apresentacao" class="tab active">
 <h2>Sobre mim</h2>
 <p>Oi, eu sou o Pedro. Moro em Santos, no litoral de São Paulo, e curso Segurança da Informação. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário.</p>
-<p>Eu construo minha entrada no mercado com prática de laboratório todos os dias. Faço o path SOC Analyst do Hack The Box, documento os Sherlocks que concluo, monto labs de detecção na AWS e estudo como cada técnica de ataque aparece na telemetria, usando o MITRE ATT&amp;CK como mapa. Ainda não tenho experiência profissional na área, e deixo isso claro em tudo que publico: meus projetos são prática de estudo documentada, não trabalho para cliente.</p>
+<p>Minha jornada para entrar no mercado está sendo com prática de laboratório todos os dias. Faço o path SOC Analyst do Hack The Box, documento Sherlocks, monto labs de detecção na AWS e estudo como cada técnica de ataque aparece na telemetria, usando o MITRE ATT&amp;CK como mapa. Ainda não tenho experiência profissional na área, e meus projetos são prática de estudo documentada.</p>
 <p>Minha base técnica vem de eletrônica, redes e nuvem. Sou técnico em Eletrônica pelo IFSP, certificado AWS Cloud Practitioner e concluí o AWS re/Start da Escola da Nuvem com um projeto final de arquitetura segura. Isso me ajuda a entender o que estou defendendo, e não só a ferramenta que gera o alerta.</p>
 <h2>Especialidades</h2>
 <div class="pills">
