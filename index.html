@@ -84,7 +84,7 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
   function type(){
     if(i>=lines.length)return;
     var d=document.createElement('div');d.textContent='$ '+lines[i];el.appendChild(d);i++;
-    setTimeout(type,420);
+    setTimeout(type,900);
   }
   type();
   var cur=document.getElementById('boot-cursor');
