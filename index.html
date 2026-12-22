@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedro Carvalho | SOC e Blue Team</title>
+<meta name="description" content="Portfólio de Pedro Carvalho, estudante de Segurança da Informação com foco em SOC e Blue Team.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--line:#1e2b47;--text:#e6edf7;--muted:#9fb0c9;--accent:#38bdf8;--green:#34d399}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:48px 20px 72px}
+header{padding:32px 0 8px}.tag{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:44px;line-height:1.1;margin:10px 0}h2{font-size:26px;margin:44px 0 14px;border-bottom:1px solid var(--line);padding-bottom:8px}
+h3{margin:0 0 6px;font-size:18px}p{color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--text)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.btn{border:1px solid var(--accent);border-radius:10px;padding:8px 16px;font-weight:600}
+.status{color:var(--green);font-weight:700}footer{margin-top:56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+ul{color:var(--muted);padding-left:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="tag">SOC · Blue Team · Cloud Security</div>
+<h1>Pedro Carvalho</h1>
+<p>Estudante de Segurança da Informação em Santos, São Paulo. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</p>
+<p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital, com disponibilidade para escala noturna e 12x36.</p>
+<div class="links">
+<a class="btn" href="https://www.linkedin.com/in/pedroalvesc/">LinkedIn</a>
+<a class="btn" href="https://github.com/carvsec">GitHub</a>
+<a class="btn" href="mailto:pedroalvesscarvalho@gmail.com">E-mail</a>
+</div>
+</header>
+
+<h2>Quem eu sou</h2>
+<p>Eu curso Segurança da Informação e venho construindo minha entrada no mercado com prática de laboratório todos os dias. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário. Ainda não tenho experiência profissional na área, e deixo isso claro em tudo que publico: meus projetos são prática de estudo documentada.</p>
+
+<h2>Ferramentas que eu uso em laboratório</h2>
+<div class="pills">
+<span class="pill">Splunk</span><span class="pill">Kibana</span><span class="pill">Sysmon</span><span class="pill">Windows Event Logs</span><span class="pill">Microsoft Defender</span><span class="pill">CrowdStrike</span><span class="pill">Wireshark</span><span class="pill">MITRE ATT&amp;CK</span><span class="pill">CyberChef</span><span class="pill">MFTECmd</span><span class="pill">ShellBags Explorer</span><span class="pill">Timeline Explorer</span><span class="pill">AWS</span><span class="pill">Linux</span><span class="pill">Bash</span>
+</div>
+
+<h2>Projetos</h2>
+<div class="grid">
+<div class="card">
+<h3><a href="https://github.com/carvsec/htb-sherlocks">Sherlocks do Hack The Box</a></h3>
+<p>Dezoito labs de investigação concluídos e documentados um a um: cenário, o que eu investiguei, achados e conclusão. Cobre DFIR, análise de malware e threat intelligence, com Wireshark, forense Windows e MITRE ATT&amp;CK.</p>
+</div>
+<div class="card">
+<h3><a href="https://github.com/carvsec/aws-guardduty-detection-lab">Lab de detecção com GuardDuty e CloudTrail</a></h3>
+<p>Triagem de quatro findings do Amazon GuardDuty aplicando a regra dos 5W, com prints de cada etapa, e investigação real de usuário IAM no AWS CloudTrail.</p>
+</div>
+<div class="card">
+<h3>Arquitetura AWS para a Escola Tech Protagon</h3>
+<p>Projeto final em grupo do AWS re/Start da Escola da Nuvem. Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, balanceador de carga, Auto Scaling em sub-redes privadas Multi-AZ e RDS MySQL Multi-AZ. Minha parte foi evolução, visão de futuro e conclusão.</p>
+</div>
+</div>
+
+<h2>Certificações e formação</h2>
+<ul>
+<li>AWS Certified Cloud Practitioner</li>
+<li>Google Cybersecurity Professional Certificate</li>
+<li>TryHackMe SOC Level 1</li>
+<li>Hack The Box Junior Cybersecurity Analyst, badge do path concluído</li>
+<li>Escola da Nuvem AWS re/Start</li>
+<li>Graduação em Segurança da Informação em andamento</li>
+<li>Técnico em Eletrônica pelo IFSP</li>
+</ul>
+
+<h2>Hack The Box</h2>
+<p>Eu faço o path SOC Analyst do Hack The Box e documentei os Sherlocks que concluí no repositório acima. Minha badge do path Junior Cybersecurity Analyst está <a href="https://academy.hackthebox.com/achievement/badge/2ef3ecee-dd3c-11f1-8591-0affe7dfeb45">neste link</a>.</p>
+
+<h2>No que eu estou trabalhando agora</h2>
+<ul>
+<li>Terminando o path SOC Analyst do Hack The Box, no módulo de análise de malware, rumo à certificação CDSA.</li>
+<li>Documentando laboratórios de investigação para montar evidência pública do meu estudo.</li>
+<li>Depois da CDSA, meu plano é Microsoft Sentinel e Defender com KQL, depois Security+ e um path de Red Team para melhorar minha visão de detecção no SOC.</li>
+</ul>
+
+<footer>Pedro Carvalho · Santos, São Paulo · Inglês intermediário · <a href="mailto:pedroalvesscarvalho@gmail.com">pedroalvesscarvalho@gmail.com</a></footer>
+</div>
+</body>
+</html>
