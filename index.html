@@ -89,7 +89,11 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
   type();
   var cur=document.getElementById('boot-cursor');
   setInterval(function(){cur.style.opacity=cur.style.opacity==='0'?'1':'0';},500);
-  function enter(){var b=document.getElementById('boot');if(b)b.remove();}
+  function enter(){var b=document.getElementById('boot');if(!b||b.dataset.done)return;b.dataset.done='1';
+  b.innerHTML='<div style="font-family:monospace;color:#fff;font-size:34px;text-align:center;padding:24px"><span style="color:#00aaff">$</span> whoami<div style="color:#9aa7b4;font-size:20px;margin-top:14px">pedro carvalho — analista SOC em formação</div></div>';
+  setTimeout(function(){b.innerHTML='<div style="font-family:monospace;color:#fff;font-size:30px;text-align:center;padding:24px"><span style="color:#00aaff">$</span> cat README.md<div style="color:#9aa7b4;font-size:18px;margin-top:14px;max-width:640px">triagem de alertas, análise de logs e investigação de incidentes, com prática documentada em laboratórios públicos</div></div>';},1600);
+  setTimeout(function(){b.remove();},3300);
+}
   document.getElementById('boot').addEventListener('click',enter);
   document.addEventListener('keydown',function(e){if(e.key==='Enter')enter();});
 })();
@@ -166,7 +170,7 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <div class="stat"><b>11</b><span>semanas de sequência</span></div>
 <div class="stat"><b>4</b><span>certificações e badges</span></div>
 </div>
-<p>Meu perfil no Hack The Box está <a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">neste link</a>, com nível 46, rank Professional e sequência de 11 semanas. Os Sherlocks que concluí estão documentados na aba de projetos.</p>
+<p><a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413" style="color:#00aaff;font-weight:700;font-size:18px;text-decoration:underline">Meu perfil no Hack The Box</a>, com nível 46, rank Professional e sequência de 11 semanas. Os Sherlocks que concluí estão documentados na aba de projetos.</p>
 <p><a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413"><img src="assets/htb-profile.png" alt="Perfil de Pedro Carvalho no Hack The Box" style="width:100%;border-radius:12px;border:1px solid #1e2b47"></a></p>
 </section>
 
