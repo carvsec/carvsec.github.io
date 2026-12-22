@@ -6,22 +6,32 @@
 <title>Pedro Carvalho | SOC e Blue Team</title>
 <meta name="description" content="Portfólio de Pedro Carvalho, estudante de Segurança da Informação com foco em SOC e Blue Team.">
 <style>
-:root{--bg:#0b1220;--card:#111a2e;--line:#1e2b47;--text:#e6edf7;--muted:#9fb0c9;--accent:#38bdf8;--green:#34d399}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
-.wrap{max-width:960px;margin:0 auto;padding:40px 20px 72px}
+:root{--bg:#0b1220;--card:#111a2e;--line:#1e2b47;--text:#e6edf7;--muted:#9fb0c9;--accent:#38bdf8;--green:#9fef00}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+.wrap{max-width:1000px;margin:0 auto;padding:44px 20px 72px}
 .tag{color:var(--accent);font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
-h1{font-size:44px;line-height:1.1;margin:10px 0}h2{font-size:26px;margin:8px 0 14px}h3{margin:0 0 6px;font-size:18px}
-p,ul{color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:48px;line-height:1.05;margin:10px 0}h2{font-size:28px;margin:34px 0 14px}h3{margin:0 0 6px;font-size:19px}
+p,ul,li{color:var(--muted)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.term{background:#0d1526;border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:15px;margin:22px 0}
+.term .cmd{color:var(--green)}.term .out{color:var(--text)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:22px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.stat b{display:block;font-size:28px;color:var(--accent)}.stat span{color:var(--muted);font-size:14px}
 nav.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0 24px;border-bottom:1px solid var(--line);padding-bottom:12px}
 nav.tabs button{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:999px;padding:8px 18px;font-size:15px;cursor:pointer}
 nav.tabs button.active{background:var(--accent);color:#06202e;border-color:var(--accent);font-weight:700}
 section.tab{display:none}section.tab.active{display:block}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
 .card img{width:100%;border-radius:10px;border:1px solid var(--line);margin-bottom:12px}
-.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}.pill{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--muted)}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}.btn{border:1px solid var(--accent);border-radius:10px;padding:8px 16px;font-weight:600}
-.status{color:var(--green);font-weight:700}footer{margin-top:56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+.status{color:#34d399;font-weight:700}
+.timeline{border-left:2px solid var(--line);padding-left:20px}.timeline div{margin-bottom:18px;position:relative}
+.timeline div:before{content:"";width:10px;height:10px;background:var(--accent);border-radius:50%;position:absolute;left:-26px;top:8px}
+.when{color:var(--accent);font-size:14px;font-weight:700}
+table{width:100%;border-collapse:collapse}td{padding:8px 10px;border-bottom:1px solid var(--line);color:var(--muted)}td:first-child{color:var(--text);font-weight:600;white-space:nowrap}
+footer{margin-top:56px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
 </style>
 </head>
 <body>
@@ -29,11 +39,23 @@ section.tab{display:none}section.tab.active{display:block}
 <header>
 <div class="tag">SOC · Blue Team · Cloud Security</div>
 <h1>Pedro Carvalho</h1>
-<p>Estudante de Segurança da Informação em Santos, São Paulo. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</p>
+<div class="term">
+<div><span class="cmd">$ whoami</span></div>
+<div class="out">pedro carvalho — analista SOC em formação · blue team · santos, são paulo</div>
+<div><span class="cmd">$ cat README.md</span></div>
+<div class="out">Estudante de Segurança da Informação. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</div>
+</div>
 <p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital, com disponibilidade para escala noturna e 12x36.</p>
+<div class="stats">
+<div class="stat"><b>18</b><span>Sherlocks concluídos</span></div>
+<div class="stat"><b>46</b><span>nível no Hack The Box</span></div>
+<div class="stat"><b>11</b><span>semanas de sequência</span></div>
+<div class="stat"><b>4</b><span>certificações e badges</span></div>
+</div>
 <div class="links">
 <a class="btn" href="https://www.linkedin.com/in/pedroalvesc/">LinkedIn</a>
 <a class="btn" href="https://github.com/carvsec">GitHub</a>
+<a class="btn" href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">Hack The Box</a>
 <a class="btn" href="mailto:pedroalvesscarvalho@gmail.com">E-mail</a>
 </div>
 </header>
@@ -42,40 +64,58 @@ section.tab{display:none}section.tab.active{display:block}
 <button data-tab="apresentacao" class="active">Apresentação</button>
 <button data-tab="projetos">Projetos</button>
 <button data-tab="certificacoes">Certificações</button>
+<button data-tab="trajetoria">Trajetória</button>
 <button data-tab="agora">No que estou trabalhando</button>
 </nav>
 
 <section id="apresentacao" class="tab active">
-<h2>Quem eu sou</h2>
-<p>Eu curso Segurança da Informação e venho construindo minha entrada no mercado com prática de laboratório todos os dias. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário. Ainda não tenho experiência profissional na área, e deixo isso claro em tudo que publico: meus projetos são prática de estudo documentada.</p>
-<h2>Ferramentas que eu uso em laboratório</h2>
+<h2>Sobre mim</h2>
+<p>Oi, eu sou o Pedro. Moro em Santos, no litoral de São Paulo, e curso Segurança da Informação. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário.</p>
+<p>Eu construo minha entrada no mercado com prática de laboratório todos os dias. Faço o path SOC Analyst do Hack The Box, documento os Sherlocks que concluo, monto labs de detecção na AWS e estudo como cada técnica de ataque aparece na telemetria, usando o MITRE ATT&amp;CK como mapa. Ainda não tenho experiência profissional na área, e deixo isso claro em tudo que publico: meus projetos são prática de estudo documentada, não trabalho para cliente.</p>
+<p>Minha base técnica vem de eletrônica, redes e nuvem. Sou técnico em Eletrônica pelo IFSP, certificado AWS Cloud Practitioner e concluí o AWS re/Start da Escola da Nuvem com um projeto final de arquitetura segura. Isso me ajuda a entender o que estou defendendo, e não só a ferramenta que gera o alerta.</p>
+<h2>Especialidades</h2>
 <div class="pills">
-<span class="pill">Splunk</span><span class="pill">Kibana</span><span class="pill">Sysmon</span><span class="pill">Windows Event Logs</span><span class="pill">Microsoft Defender</span><span class="pill">CrowdStrike</span><span class="pill">Wireshark</span><span class="pill">MITRE ATT&amp;CK</span><span class="pill">CyberChef</span><span class="pill">MFTECmd</span><span class="pill">ShellBags Explorer</span><span class="pill">Timeline Explorer</span><span class="pill">AWS</span><span class="pill">Linux</span><span class="pill">Bash</span>
+<span class="pill">Triagem de alertas</span><span class="pill">Análise de logs</span><span class="pill">SIEM</span><span class="pill">Splunk</span><span class="pill">Kibana</span><span class="pill">Sysmon</span><span class="pill">Windows Event Logs</span><span class="pill">EDR</span><span class="pill">Microsoft Defender</span><span class="pill">CrowdStrike</span><span class="pill">Wireshark</span><span class="pill">MITRE ATT&amp;CK</span><span class="pill">DFIR</span><span class="pill">Análise de malware</span><span class="pill">Threat intelligence</span><span class="pill">AWS</span><span class="pill">Linux</span><span class="pill">Bash</span>
 </div>
 <h2>Hack The Box</h2>
-<p>Eu faço o path SOC Analyst do Hack The Box e documentei os Sherlocks que concluí na aba de projetos. Meu perfil no Hack The Box está <a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">neste link</a>, com nível 46, rank Professional e sequência de 11 semanas.</p>
+<p>Meu perfil no Hack The Box está <a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">neste link</a>, com nível 46, rank Professional e sequência de 11 semanas. Os Sherlocks que concluí estão documentados na aba de projetos.</p>
 <p><a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413"><img src="assets/htb-profile.png" alt="Perfil de Pedro Carvalho no Hack The Box" style="width:100%;border-radius:12px;border:1px solid #1e2b47"></a></p>
 </section>
 
 <section id="projetos" class="tab">
-<h2>Projetos</h2>
+<h2>Projetos e writeups</h2>
 <div class="grid">
 <div class="card">
 <img src="assets/projeto-sherlocks.png" alt="Lista de Sherlocks concluídos no Hack The Box">
 <h3><a href="https://github.com/carvsec/htb-sherlocks">Sherlocks do Hack The Box</a></h3>
-<p>Dezoito labs de investigação concluídos e documentados um a um: cenário, o que eu investiguei, achados e conclusão. Cobre DFIR, análise de malware e threat intelligence, com Wireshark, forense Windows e MITRE ATT&amp;CK.</p>
+<p>Dezoito labs de investigação concluídos e documentados um a um: cenário, o que eu investiguei, achados e conclusão. Cobre DFIR, análise de malware e threat intelligence. Os três que melhor mostram trabalho de SOC N1 são Reaper, correlação de PCAP com logs a partir de alerta de SIEM, Campfire-1, Kerberoasting com logs do controlador de domínio, e Unit42, malware com logs Sysmon e exfiltração.</p>
+<p><b>Competências:</b> Wireshark, forense Windows, MFTECmd, ShellBags Explorer, Timeline Explorer, CyberChef, MITRE ATT&amp;CK</p>
 </div>
 <div class="card">
 <img src="https://raw.githubusercontent.com/carvsec/aws-guardduty-detection-lab/main/screenshots/f1-exfiltration-s3/f1-exfiltration-s3-overview.png" alt="Finding de exfiltração S3 no Amazon GuardDuty">
 <h3><a href="https://github.com/carvsec/aws-guardduty-detection-lab">Lab de detecção com GuardDuty e CloudTrail</a></h3>
-<p>Triagem de quatro findings do Amazon GuardDuty aplicando a regra dos 5W, com prints de cada etapa, e investigação real de usuário IAM no AWS CloudTrail.</p>
+<p>Triagem de quatro findings do Amazon GuardDuty aplicando a regra dos 5W em cada um: who, what, when, where e why. Cada finding tem resumo do alerta, evidências observadas, MITRE ATT&amp;CK, investigação, classificação e contenção, com prints de cada etapa. Também investiguei um usuário IAM de teste no AWS CloudTrail, da criação à exclusão.</p>
+<p><b>Competências:</b> Amazon GuardDuty, AWS CloudTrail, IAM, S3, triagem de alertas em nuvem</p>
 </div>
 <div class="card">
 <img src="assets/projeto-kadmus.png" alt="Diagrama de arquitetura AWS do projeto Equipe Kadmus">
 <h3>Arquitetura AWS para a Escola Tech Protagon</h3>
-<p>Projeto final em grupo do AWS re/Start da Escola da Nuvem. Arquitetura elástica e segura com WAF, GuardDuty, CloudWatch, balanceador de carga, Auto Scaling em sub-redes privadas Multi-AZ e RDS MySQL Multi-AZ. Minha parte foi evolução, visão de futuro e conclusão.</p>
+<p>Projeto final em grupo do AWS re/Start da Escola da Nuvem, a Equipe Kadmus. Arquitetura elástica e segura para o site e as matrículas de uma escola: WAF, Shield e balanceador de carga na borda, EC2 em Auto Scaling em sub-redes privadas Multi-AZ, RDS MySQL Multi-AZ, GuardDuty e CloudWatch. Minha parte foi evolução, visão de futuro e conclusão, com VPC Endpoints, esteira CI/CD e cache.</p>
+<p><b>Competências:</b> AWS, VPC, WAF, GuardDuty, CloudWatch, alta disponibilidade, trabalho em equipe</p>
 </div>
 </div>
+<h2>Labs documentados</h2>
+<table>
+<tr><td>Reaper</td><td>Correlação de PCAP com logs de eventos a partir de alerta de SIEM</td></tr>
+<tr><td>Campfire-1 e 2</td><td>Kerberoasting e investigação em controlador de domínio</td></tr>
+<tr><td>Unit42</td><td>Malware com logs Sysmon, timestomping e exfiltração</td></tr>
+<tr><td>Brutus</td><td>Força bruta SSH e escalação de privilégio</td></tr>
+<tr><td>CrownJewel-1 e 2</td><td>Dump de NTDS.dit via shadow copy</td></tr>
+<tr><td>PhantomRing</td><td>Análise de malware e indicadores de C2</td></tr>
+<tr><td>Baggage e BFT</td><td>Forense Windows com artefatos de execução e sistema de arquivos</td></tr>
+<tr><td>Dream Job-1 e UFO-1</td><td>Threat intelligence e mapeamento MITRE ATT&amp;CK</td></tr>
+<tr><td>Assistant, SSHole, MangoBleed, RomCom, SmartyPants, Operation Blackout</td><td>DFIR e investigação de incidentes variados</td></tr>
+</table>
 </section>
 
 <section id="certificacoes" class="tab">
@@ -84,17 +124,17 @@ section.tab{display:none}section.tab.active{display:block}
 <div class="card">
 <img src="assets/cert-aws.png" alt="Certificado AWS Certified Cloud Practitioner">
 <h3>AWS Certified Cloud Practitioner</h3>
-<p>Emitido em novembro de 2026, válido até novembro de 2029.</p>
+<p>Emitido em novembro de 2026, válido até novembro de 2029. Fundamentos de nuvem, segurança compartilhada, IAM e serviços principais da AWS.</p>
 </div>
 <div class="card">
 <img src="assets/cert-google.png" alt="Certificado Google Cybersecurity">
 <h3>Google Cybersecurity Professional Certificate</h3>
-<p>Nove cursos concluídos em outubro de 2026, cobrindo SIEM, Linux, SQL, Python e resposta a incidentes.</p>
+<p>Nove cursos concluídos em outubro de 2026, cobrindo SIEM, Linux, SQL, Python, redes e resposta a incidentes.</p>
 </div>
 <div class="card">
 <img src="assets/cert-thm.png" alt="Certificado TryHackMe SOC Level 1">
 <h3>TryHackMe SOC Level 1</h3>
-<p>Trilha de SOC concluída em outubro de 2026.</p>
+<p>Trilha de SOC concluída em outubro de 2026, com prática de monitoramento, triagem e investigação.</p>
 </div>
 <div class="card">
 <img src="https://static.hackthebox.com/academy/badges/7043ee16b83b7226b7822e9a46de394c/logo.png" alt="Badge Hack The Box Junior Cybersecurity Analyst">
@@ -104,10 +144,23 @@ section.tab{display:none}section.tab.active{display:block}
 </div>
 <h2>Formação</h2>
 <ul>
-<li>Escola da Nuvem AWS re/Start</li>
-<li>Graduação em Segurança da Informação em andamento</li>
+<li>Graduação em Segurança da Informação em andamento, conclusão prevista para 2029</li>
+<li>Escola da Nuvem AWS re/Start, 300 horas, com projeto final em grupo</li>
 <li>Técnico em Eletrônica pelo IFSP</li>
+<li>Inglês intermediário</li>
 </ul>
+</section>
+
+<section id="trajetoria" class="tab">
+<h2>Trajetória</h2>
+<div class="timeline">
+<div><div class="when">2026, agora</div><h3>Path SOC Analyst do Hack The Box</h3><p>Estudando o módulo de análise de malware, com conclusão do path prevista ainda para dezembro de 2026, rumo à certificação CDSA. Nível 46 e sequência de 11 semanas na plataforma.</p></div>
+<div><div class="when">Novembro a dezembro de 2026</div><h3>Projeto final Equipe Kadmus</h3><p>Arquitetura AWS elástica e segura para a Escola Tech Protagon, no encerramento do AWS re/Start da Escola da Nuvem.</p></div>
+<div><div class="when">Novembro de 2026</div><h3>AWS Cloud Practitioner e badge HTB</h3><p>Certificação AWS emitida e badge do path Junior Cybersecurity Analyst do Hack The Box concluída.</p></div>
+<div><div class="when">Outubro de 2026</div><h3>Google Cybersecurity e TryHackMe SOC Level 1</h3><p>Nove cursos do certificado profissional do Google e a trilha de SOC do TryHackMe concluídos no mesmo mês.</p></div>
+<div><div class="when">2026</div><h3>Graduação em Segurança da Informação</h3><p>Início da graduação, que sigo cursando enquanto busco minha primeira vaga na área.</p></div>
+<div><div class="when">2019 a 2022</div><h3>Técnico em Eletrônica no IFSP</h3><p>Base de hardware, redes e sistemas que hoje sustenta meu estudo de segurança.</p></div>
+</div>
 </section>
 
 <section id="agora" class="tab">
@@ -118,6 +171,7 @@ section.tab{display:none}section.tab.active{display:block}
 <li>Em seguida, fazer mais projetos de segurança e mais prática de laboratório, documentando tudo aqui e no GitHub.</li>
 <li>Depois disso, tirar a Security+.</li>
 </ul>
+<p>Enquanto isso, busco estágio ou vaga júnior em SOC e Blue Team, com disponibilidade total de horários, incluindo escala noturna e 12x36.</p>
 </section>
 
 <footer>Pedro Carvalho · Santos, São Paulo · Inglês intermediário · <a href="mailto:pedroalvesscarvalho@gmail.com">pedroalvesscarvalho@gmail.com</a></footer>
