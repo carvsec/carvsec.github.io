@@ -50,6 +50,27 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 </style>
 </head>
 <body>
+<div id="bytes-left" class="sidebytes" style="left:18px"></div>
+<div id="bytes-right" class="sidebytes" style="right:18px"></div>
+<style>.sidebytes{position:fixed;top:0;height:100vh;width:150px;color:#16405e;font-size:12px;line-height:1.9;letter-spacing:2px;white-space:pre-wrap;word-break:break-all;overflow:hidden;user-select:none;pointer-events:none;z-index:0}
+@media(max-width:1180px){.sidebytes{display:none}}</style>
+<script>
+(function(){
+  var L=document.getElementById('bytes-left'),R=document.getElementById('bytes-right');
+  function gen(){
+    var s='';
+    for(var i=0;i<900;i++){
+      var r=Math.random();
+      if(r<0.45){s+=Math.random()<0.5?'0':'1';}
+      else if(r<0.8){s+=Math.floor(Math.random()*256).toString(16).padStart(2,'0')+' ';}
+      else{s+='0x'+Math.floor(Math.random()*65536).toString(16).padStart(4,'0')+' ';}
+    }
+    return s;
+  }
+  function tick(){L.textContent=gen();R.textContent=gen();}
+  tick();setInterval(tick,900);
+})();
+</script>
 <div class="wrap">
 <header>
 <div class="topbar">
@@ -58,7 +79,6 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <button data-tab="projetos">projetos</button>
 <button data-tab="certificacoes">certificações</button>
 <button data-tab="trajetoria">trajetória</button>
-<button data-tab="agora">agora</button>
 </nav>
 </div>
 <div style="margin:44px 0 6px">
@@ -89,7 +109,6 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 </header>
 
 
-<div id="bytes2" style="color:#1d4e6b;font-size:12px;letter-spacing:2px;white-space:nowrap;overflow:hidden;margin:26px 0 0;user-select:none"></div>
 <section id="apresentacao" class="tab active">
 <h2>Sobre mim</h2>
 <p>Oi, eu sou o Pedro. Moro em Santos, no litoral de São Paulo, e curso Segurança da Informação. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário.</p>
@@ -185,34 +204,7 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 </div>
 </section>
 
-<section id="agora" class="tab">
-<h2>No que eu estou trabalhando agora</h2>
-<ul>
-<li>Terminando o path SOC Analyst do Hack The Box, no módulo de análise de malware.</li>
-<li>Depois, tirar a certificação CDSA do Hack The Box.</li>
-<li>Em seguida, fazer mais projetos de segurança e mais prática de laboratório, documentando tudo aqui e no GitHub.</li>
-<li>Depois disso, tirar a Security+.</li>
-</ul>
-<p>Enquanto isso, busco estágio ou vaga júnior em SOC e Blue Team, com disponibilidade total de horários, incluindo escala noturna e 12x36.</p>
-</section>
 
-<div id="bytes" style="color:#1d4e6b;font-size:12px;letter-spacing:2px;white-space:nowrap;overflow:hidden;margin:26px 0 0;user-select:none"></div>
-<script>
-(function(){
-  var el=document.getElementById('bytes');var el2=document.getElementById('bytes2');
-  function gen(){
-    var s='';
-    for(var i=0;i<140;i++){
-      var r=Math.random();
-      if(r<0.45){s+=Math.random()<0.5?'0':'1';}
-      else if(r<0.8){s+=Math.floor(Math.random()*256).toString(16).padStart(2,'0')+' ';}
-      else{s+='0x'+Math.floor(Math.random()*65536).toString(16).padStart(4,'0')+' ';}
-    }
-    el.textContent=s;if(el2)el2.textContent=s.split('').reverse().join('');
-  }
-  gen(); setInterval(gen,900);
-})();
-</script>
 <footer>Pedro Carvalho · Santos, São Paulo · Inglês intermediário · <a href="mailto:pedroalvesscarvalho@gmail.com">pedroalvesscarvalho@gmail.com</a></footer>
 </div>
 <script>
