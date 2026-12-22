@@ -11,7 +11,7 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:'JetBrains Mono',ui-monospace,monospace;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
 .wrap{max-width:860px;margin:0 auto;padding:0 22px 70px;border-left:1px solid var(--line);border-right:1px solid var(--line);min-height:100vh}
-.topbar{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
+.topbar{display:flex;justify-content:flex-end;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
 .logo{font-weight:700;color:var(--text)}.logo span{color:var(--red)}
 nav.tabs{display:flex;gap:20px;flex-wrap:wrap}
 nav.tabs button{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:0}
@@ -53,7 +53,6 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <div class="wrap">
 <header>
 <div class="topbar">
-<div class="logo"><span>&gt;</span> carvsec</div>
 <nav class="tabs">
 <button data-tab="apresentacao" class="active">início</button>
 <button data-tab="projetos">projetos</button>
@@ -62,54 +61,12 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <button data-tab="agora">agora</button>
 </nav>
 </div>
-<pre class="ascii">                                                   ::
-                                 .:==-::.:-----::.  .:.
-                                :=******+++++==-:..  .-:
-                               :+*******+++++++=:..:..--.
-                             ..=+**************+-:.:=:--:
-                              .=++=====+*##**+-:::..=+-::
-                              .+=+**+==+*##+-:-===-:=#=::
-                              :+++=-::-+***=. :=:...-%=:-
-                              -**++++=++***+.  :--:..=+.-
-                           ==.=*******##****-  .-=--:-*:--.
-                          .**=+**########***-   :==-:-#*:::
-                          .*#++*########*+*+...:+*+-:=%*.::
-                          .***+*##########**+--=**+=:+%+ ::
-                           =##+**##%###*+++=----+++=:*%-.-
-                            :=+**##%##****++=-:-++=-=#%:.
-                              .+*#########****+==+--*%=
-                               -+*########***+=-:--*%%-
-                               :++***######**+--++*%%%-
-                               :**+==++++++=-:-+**#**%-
-                               :##**+===--:...----::=#=
-                               :####**+++==-:...  ...++.
-                               :#####+****++=---==--....
-                                -*##%%%####**++++=-.
-                                  .:-=+++++=-::..
-                                                                            .
-                                                                              ..
-                                                                                ..
-                                                                                 ..
-                                                                                  .:
-
-
-
-
-
-
-
-
-
-
-
-
-</pre>
 <div class="term">
 <div class="cmd">whoami</div>
 <div class="out">pedro carvalho — analista SOC em formação · blue team · santos, são paulo</div>
 <div class="cmd">cat README.md</div>
 <div class="out">Estudante de Segurança da Informação. Eu estudo e pratico triagem de alertas, análise de logs e investigação de incidentes, e documento o que aprendo em laboratórios públicos.</div>
-<div class="cmd">ls projetos/ certificações/ sobre.md</div>
+<div class="cmd">ls projetos/ certificações/ carvsec.md</div>
 </div>
 <p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital, escala noturna e 12x36.</p>
 <div class="stats">
