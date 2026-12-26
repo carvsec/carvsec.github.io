@@ -14,7 +14,7 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:'JetBrains Mono',ui-monospace,monospace;background:var(--bg);color:var(--text);line-height:1.7;font-size:15px}
 .wrap{max-width:860px;margin:0 auto;padding:0 22px 70px;border-left:1px solid var(--line);border-right:1px solid var(--line);min-height:100vh}
-.topbar{display:flex;justify-content:flex-end;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
+.topbar{display:flex;justify-content:space-between;position:sticky;top:0;background:rgba(5,5,5,.92);backdrop-filter:blur(8px);z-index:20;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);flex-wrap:wrap;gap:12px}
 .logo{font-weight:700;color:var(--text)}.logo span{color:var(--red)}
 nav.tabs{display:flex;gap:20px;flex-wrap:wrap}
 nav.tabs button{background:none;border:0;color:var(--muted);font:inherit;font-size:14px;cursor:pointer;padding:0}
@@ -50,6 +50,8 @@ table{width:100%;border-collapse:collapse}td{padding:9px 10px;border-bottom:1px 
 td:first-child{color:var(--text);white-space:nowrap}
 footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
 @media(max-width:640px){.ascii{font-size:5.5px}nav.tabs{gap:12px}}
+
+.hero{margin:34px 0 8px}.hero h1{font-size:44px;line-height:1.1}.hero .role{color:var(--red);font-size:18px;font-weight:700}.badge{display:inline-block;border:1px solid var(--red);color:var(--red);padding:2px 10px;border-radius:999px;font-size:12px;margin-bottom:12px}.btn{display:inline-block;background:var(--red);color:#000!important;font-weight:700;padding:9px 18px;text-decoration:none;border-radius:6px}.btn:hover{background:#fff}.availability{border:1px solid var(--green);padding:18px;margin:28px 0;background:#071207}.availability b{color:var(--green)}.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.contact-grid a{border:1px solid var(--line);padding:16px;background:var(--panel);text-decoration:none}.contact-grid a:hover{border-color:var(--red)}.seal{display:inline-block;background:#06283d;color:#7fd4ff;padding:2px 9px;border-radius:999px;font-size:12px;margin-bottom:10px}.stack-group{margin:18px 0}.stack-group h3{color:var(--red);text-transform:uppercase;font-size:13px;letter-spacing:.08em}.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}dialog{background:#0a0a0a;color:var(--text);border:1px solid var(--red);max-width:680px;width:92vw;padding:28px}dialog::backdrop{background:rgba(0,0,0,.85)}dialog h3{font-size:22px}dialog button{background:var(--red);border:0;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
 </style>
 </head>
 <body>
@@ -111,7 +113,7 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <button data-tab="trajetoria">trajetória</button>
 </nav>
 </div>
-<div class="term" style="margin-top:44px">
+<div class="hero reveal"><h1>Pedro Carvalho</h1><div class="role">SOC · Blue Team · Santos, São Paulo</div><p>Triagem de alertas, análise de logs e investigação de incidentes, com prática documentada em laboratórios públicos. Remoto, híbrido ou presencial em Santos ou São Paulo capital, escala noturna e 12x36.</p><p><a class="btn" href="#projetos" onclick="document.querySelector('[data-tab=projetos]').click()">ver projetos</a></p></div><div class="term" style="margin-top:28px">
 <div class="cmd">whoami</div>
 <div class="out">pedro carvalho — analista SOC em formação · blue team · santos, são paulo</div>
 <div class="cmd">cat README.md</div>
@@ -155,18 +157,12 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <p>Oi, eu sou o Pedro. Moro em Santos, no litoral de São Paulo, e curso Segurança da Informação. Meu foco é o trabalho de um analista SOC N1: ler o alerta, separar sinal de ruído, investigar a evidência e escalar com contexto quando necessário.</p>
 <p>Minha jornada para entrar no mercado está sendo com prática de laboratório todos os dias. Faço o path SOC Analyst do Hack The Box, documento Sherlocks, monto labs de detecção na AWS e estudo como cada técnica de ataque aparece na telemetria, usando o MITRE ATT&amp;CK como mapa. Ainda não tenho experiência profissional na área, e meus projetos são prática de estudo documentada.</p>
 <p>Minha base técnica vem de eletrônica, redes e nuvem. Sou técnico em Eletrônica pelo IFSP, certificado AWS Cloud Practitioner e concluí o AWS re/Start da Escola da Nuvem com um projeto final de arquitetura segura. Isso me ajuda a entender o que estou defendendo, e não só a ferramenta que gera o alerta.</p>
-<div class="links">
-<a href="https://www.linkedin.com/in/pedroalvesc/">linkedin</a>
-<a href="https://github.com/carvsec">github</a>
-<a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">hack the box</a>
-<a href="mailto:pedroalvesscarvalho@gmail.com">e-mail</a>
-</div>
-<p class="status">Buscando estágio ou vaga júnior em SOC e Blue Team. Remoto, híbrido ou presencial em Santos ou São Paulo capital, escala noturna e 12x36.</p>
-<h2>Especialidades</h2>
-<div class="pills">
-<span class="pill">Triagem de alertas</span><span class="pill">Análise de logs</span><span class="pill">SIEM</span><span class="pill">Splunk</span><span class="pill">Kibana</span><span class="pill">Sysmon</span><span class="pill">Windows Event Logs</span><span class="pill">EDR</span><span class="pill">Microsoft Defender</span><span class="pill">CrowdStrike</span><span class="pill">Wireshark</span><span class="pill">MITRE ATT&amp;CK</span><span class="pill">DFIR</span><span class="pill">Análise de malware</span><span class="pill">Threat intelligence</span><span class="pill">AWS</span><span class="pill">Linux</span><span class="pill">Bash</span>
-</div>
-<h2>Hack The Box</h2>
+<div class="availability reveal"><b>● DISPONÍVEL</b><h3>Buscando estágio ou vaga júnior em SOC e Blue Team</h3><p>Remoto em todo o Brasil, híbrido ou presencial em Santos ou São Paulo capital. Disponibilidade total de horários, inclusive escala noturna e 12x36.</p></div>
+<h2>Stack</h2>
+<div class="stack-group"><h3>SIEM e logs</h3><div class="pills"><span class="pill">Splunk</span><span class="pill">Kibana</span><span class="pill">Sysmon</span><span class="pill">Windows Event Logs</span><span class="pill">MITRE ATT&amp;CK</span></div></div>
+<div class="stack-group"><h3>Endpoint e EDR</h3><div class="pills"><span class="pill">Microsoft Defender</span><span class="pill">CrowdStrike</span><span class="pill">DFIR</span><span class="pill">Análise de malware</span></div></div>
+<div class="stack-group"><h3>Rede</h3><div class="pills"><span class="pill">Wireshark</span><span class="pill">Redes</span><span class="pill">Threat intelligence</span></div></div>
+<div class="stack-group"><h3>Cloud e sistemas</h3><div class="pills"><span class="pill">AWS</span><span class="pill">GuardDuty</span><span class="pill">CloudTrail</span><span class="pill">Linux</span><span class="pill">Windows</span><span class="pill">Bash</span></div></div><h2>Hack The Box</h2>
 <div class="stats">
 <div class="stat"><b>18</b><span>sherlocks concluídos</span></div>
 <div class="stat"><b>46</b><span>nível no hack the box</span></div>
@@ -180,22 +176,22 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 <section id="projetos" class="tab">
 <div style="background:#00aaff;color:#000;font-weight:700;padding:6px 14px;display:flex;justify-content:space-between;margin:38px 0 18px"><span>últimos writeups e projetos</span><a href="https://github.com/carvsec" style="color:#000;text-decoration:none">ver todos no github →</a></div>
 <div class="grid">
-<div class="card">
+<div class="card reveal"><span class="seal">18 labs concluídos</span>
 <h3><a href="https://github.com/carvsec/htb-sherlocks">Sherlocks do Hack The Box</a></h3>
 <p>Dezoito labs de investigação concluídos e documentados um a um: cenário, o que eu investiguei, achados e conclusão. Cobre DFIR, análise de malware e threat intelligence. Os três que melhor mostram trabalho de SOC N1 são Reaper, correlação de PCAP com logs a partir de alerta de SIEM, Campfire-1, Kerberoasting com logs do controlador de domínio, e Unit42, malware com logs Sysmon e exfiltração.</p>
-<p><b>Competências:</b> Wireshark, forense Windows, MFTECmd, ShellBags Explorer, Timeline Explorer, CyberChef, MITRE ATT&amp;CK</p>
+<p><button onclick="document.getElementById('modal-sherlocks').showModal()">ver detalhes</button></p><p><b>Competências:</b> Wireshark, forense Windows, MFTECmd, ShellBags Explorer, Timeline Explorer, CyberChef, MITRE ATT&amp;CK</p>
 </div>
 <div class="card">
 <img src="https://raw.githubusercontent.com/carvsec/aws-guardduty-detection-lab/main/screenshots/f1-exfiltration-s3/f1-exfiltration-s3-overview.png" alt="Finding de exfiltração S3 no Amazon GuardDuty">
-<h3><a href="https://github.com/carvsec/aws-guardduty-detection-lab">Lab de detecção com GuardDuty e CloudTrail</a></h3>
+<span class="seal">lab de detecção</span><h3><a href="https://github.com/carvsec/aws-guardduty-detection-lab">Lab de detecção com GuardDuty e CloudTrail</a></h3>
 <p>Triagem de quatro findings do Amazon GuardDuty aplicando a regra dos 5W em cada um: who, what, when, where e why. Cada finding tem resumo do alerta, evidências observadas, MITRE ATT&amp;CK, investigação, classificação e contenção, com prints de cada etapa. Também investiguei um usuário IAM de teste no AWS CloudTrail, da criação à exclusão.</p>
-<p><b>Competências:</b> Amazon GuardDuty, AWS CloudTrail, IAM, S3, triagem de alertas em nuvem</p>
+<p><button onclick="document.getElementById('modal-guardduty').showModal()">ver detalhes</button></p><p><b>Competências:</b> Amazon GuardDuty, AWS CloudTrail, IAM, S3, triagem de alertas em nuvem</p>
 </div>
 <div class="card">
 <img src="assets/projeto-kadmus.png" alt="Diagrama de arquitetura AWS do projeto Equipe Kadmus">
-<h3>Arquitetura AWS para a Escola Tech Protagon</h3>
+<span class="seal">projeto final em equipe</span><h3>Arquitetura AWS para a Escola Tech Protagon</h3>
 <p>Projeto final em grupo do AWS re/Start da Escola da Nuvem, a Equipe Kadmus. Arquitetura elástica e segura para o site e as matrículas de uma escola: WAF, Shield e balanceador de carga na borda, EC2 em Auto Scaling em sub-redes privadas Multi-AZ, RDS MySQL Multi-AZ, GuardDuty e CloudWatch. Minha parte foi evolução, visão de futuro e conclusão, com VPC Endpoints, esteira CI/CD e cache.</p>
-<p><b>Competências:</b> AWS, VPC, WAF, GuardDuty, CloudWatch, alta disponibilidade, trabalho em equipe</p>
+<p><button onclick="document.getElementById('modal-kadmus').showModal()">ver detalhes</button></p><p><b>Competências:</b> AWS, VPC, WAF, GuardDuty, CloudWatch, alta disponibilidade, trabalho em equipe</p>
 </div>
 </div>
 <h2>Labs documentados</h2>
@@ -258,7 +254,9 @@ footer{margin-top:60px;color:var(--muted);font-size:13px;border-top:1px solid va
 </section>
 
 
-<footer>Pedro Carvalho · Santos, São Paulo · Inglês intermediário · <a href="mailto:pedroalvesscarvalho@gmail.com">pedroalvesscarvalho@gmail.com</a></footer>
+<dialog id="modal-sherlocks"><h3>Sherlocks do Hack The Box</h3><p><b>Problema:</b> investigar incidentes a partir de evidências soltas, como PCAP, logs do controlador de domínio e telemetria Sysmon.</p><p><b>Investigação:</b> correlação de eventos, linha do tempo e mapeamento MITRE ATT&amp;CK em 18 labs, com Reaper, Campfire-1 e Unit42 como destaques.</p><p><b>Ferramentas:</b> Wireshark, MFTECmd, ShellBags Explorer, Timeline Explorer, CyberChef.</p><p><b>Resultado:</b> 18 investigações documentadas publicamente.</p><p><a href="https://github.com/carvsec/htb-sherlocks">abrir repositório</a></p><button onclick="this.closest('dialog').close()">fechar</button></dialog>
+<dialog id="modal-guardduty"><h3>Lab GuardDuty e CloudTrail</h3><p><b>Problema:</b> separar finding relevante de ruído em ambiente AWS.</p><p><b>Investigação:</b> triagem de 4 findings pela regra dos 5W e investigação de usuário IAM de teste no CloudTrail.</p><p><b>Ferramentas:</b> GuardDuty, CloudTrail, IAM, S3.</p><p><b>Resultado:</b> relatório público com evidências, classificação e contenção por finding.</p><p><a href="https://github.com/carvsec/aws-guardduty-detection-lab">abrir repositório</a></p><button onclick="this.closest('dialog').close()">fechar</button></dialog>
+<dialog id="modal-kadmus"><h3>Equipe Kadmus</h3><p><b>Problema:</b> hospedar site e matrículas de uma escola com elasticidade e segurança.</p><p><b>Investigação:</b> arquitetura Multi-AZ com WAF, ALB, Auto Scaling em sub-redes privadas, RDS Multi-AZ, GuardDuty e CloudWatch.</p><p><b>Minha parte:</b> evolução, visão de futuro e conclusão, com VPC Endpoints, CI/CD e cache.</p><p><b>Resultado:</b> projeto final do AWS re/Start apresentado em equipe.</p><button onclick="this.closest('dialog').close()">fechar</button></dialog><section class="reveal"><h2>Contato</h2><div class="contact-grid"><a href="mailto:pedroalvesscarvalho@gmail.com">e-mail<br><span class="tag">pedroalvesscarvalho@gmail.com</span></a><a href="https://www.linkedin.com/in/pedroalvesc/">linkedin<br><span class="tag">pedroalvesc</span></a><a href="https://github.com/carvsec">github<br><span class="tag">carvsec</span></a><a href="https://profile.hackthebox.com/profile/019fe1dd-8e2c-7082-b11f-b8968bfad413">hack the box<br><span class="tag">hsksec</span></a><a href="curriculo-pedro-carvalho.pdf" download>currículo<br><span class="tag">SOC júnior em PDF</span></a></div></section><section class="reveal"><h2>Estudando agora</h2><p>Path SOC Analyst do Hack The Box, módulo de análise de malware, rumo à certificação CDSA. Depois, mais projetos de segurança e prática documentada, e então Security+.</p></section><footer>Pedro Carvalho · Santos, São Paulo · Inglês intermediário</footer>
 </div>
 <script>
 document.querySelectorAll('nav.tabs button').forEach(function(b){
@@ -285,5 +283,5 @@ document.querySelectorAll('nav.tabs button').forEach(function(b){
   document.addEventListener('keydown',function(e){if(e.key==='Escape')box.style.display='none';});
 })();
 </script>
-</body>
+<script>var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add("visible")})},{threshold:.12});document.querySelectorAll(".reveal,.card").forEach(function(el){el.classList.add("reveal");io.observe(el)});</script></body>
 </html>
